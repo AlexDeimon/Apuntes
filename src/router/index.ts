@@ -220,6 +220,11 @@ const router = createRouter({
       component: () => import('@/views/JavaScript/AsyncAwaitJS.vue'),
     },
     {
+      path: '/js/ajax',
+      name: 'js-ajax',
+      component: () => import('@/views/JavaScript/AjaxJS.vue'),
+    },
+    {
       path: '/bootstrap/inicio',
       name: 'bootstrap-inicio',
       component: () => import('@/views/Bootstrap/InicioBootstrap.vue'),
