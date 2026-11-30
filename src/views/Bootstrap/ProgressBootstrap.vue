@@ -5,7 +5,7 @@
       <p class="subtitle">Barras de progreso personalizadas con soporte para etiquetas de texto, colores, animaciones y barras apiladas.</p>
     </div>
     <section class="topic-section">
-      <h2 class="section-title bootstrap">Estructura Basica</h2>
+      <h2 class="section-title bootstrap">Estructura Básica</h2>
       <p class="section-desc">Las barras de progreso se construyen con <strong>dos elementos</strong>: el contenedor <code>.progress</code> y la barra interna <code>.progress-bar</code>. No usan el elemento HTML nativo <code>&lt;progress&gt;</code>, lo que permite apilarlas y animarlas libremente.</p>
       <div class="cards-grid">
         <div class="card info">
@@ -15,10 +15,10 @@
             <li><span class="def-term">.progress-bar:</span> La barra de color interior. El ancho se controla con style="width: X%" o con utilidades de ancho de Bootstrap.</li>
             <li><span class="def-term">role="progressbar":</span> Indica al lector de pantalla que es una barra de progreso.</li>
             <li><span class="def-term">aria-valuenow:</span> Valor actual de la barra.</li>
-            <li><span class="def-term">aria-valuemin / aria-valuemax:</span> Valor minimo y maximo (normalmente 0 y 100).</li>
-            <li><span class="def-term">aria-label:</span> Descripcion textual para accesibilidad.</li>
+            <li><span class="def-term">aria-valuemin / aria-valuemax:</span> Valor mínimo y máximo (normalmente 0 y 100).</li>
+            <li><span class="def-term">aria-label:</span> Descripción textual para accesibilidad.</li>
           </ul>
-          <CodeBlock language="html" code='<!-- Estructura minima de una barra de progreso -->
+          <CodeBlock language="html" code='<!-- Estructura mínima de una barra de progreso -->
 <div class="progress" role="progressbar"
      aria-label="Progreso del proyecto"
      aria-valuenow="75"
@@ -37,7 +37,7 @@
 </div>' />
         </div>
         <div class="card info">
-          <div class="card-header"><h3>Demo: Progreso Basico</h3></div>
+          <div class="card-header"><h3>Demo: Progreso Básico</h3></div>
           <div class="bs-demo-area">
             <p class="bs-demo-label">0%</p>
             <div class="bs-progress" role="progressbar" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100">
@@ -126,14 +126,14 @@
     <hr class="divider" />
     <section class="topic-section">
       <h2 class="section-title bootstrap">Barras Apiladas</h2>
-      <p class="section-desc">Bootstrap 5.3 introduce el componente <code>.progress-stacked</code> como contenedor para apilar multiples barras de progreso dentro del mismo track, creando barras segmentadas.</p>
+      <p class="section-desc">Bootstrap 5.3 introduce el componente <code>.progress-stacked</code> como contenedor para apilar múltiples barras de progreso dentro del mismo track, creando barras segmentadas.</p>
       <div class="cards-grid">
         <div class="card info">
           <div class="card-header"><h3>Sintaxis Apilada (BS 5.3)</h3></div>
           <ul class="def-list">
-            <li><span class="def-term">.progress-stacked:</span> Contenedor externo que agrupa multiples barras. Nuevo en Bootstrap 5.3.</li>
-            <li><span class="def-term">Multiples .progress:</span> Dentro del stacked, cada segmento es su propio .progress con su .progress-bar.</li>
-            <li><span class="def-term">Suma total:</span> Los anchos de todas las barras deben sumar 100% (o menos si el total no llega al maximo).</li>
+            <li><span class="def-term">.progress-stacked:</span> Contenedor externo que agrupa múltiples barras. Nuevo en Bootstrap 5.3.</li>
+            <li><span class="def-term">Múltiples .progress:</span> Dentro del stacked, cada segmento es su propio .progress con su .progress-bar.</li>
+            <li><span class="def-term">Suma total:</span> Los anchos de todas las barras deben sumar 100% (o menos si el total no llega al máximo).</li>
           </ul>
           <CodeBlock language="html" code='<!-- Barras apiladas — Bootstrap 5.3+ -->
 <div class="progress-stacked">
@@ -160,7 +160,7 @@
         <div class="card info">
           <div class="card-header"><h3>Demo: Barras Apiladas</h3></div>
           <div class="bs-demo-area">
-            <p class="bs-demo-label">Distribucion de Tareas</p>
+            <p class="bs-demo-label">Distribución de Tareas</p>
             <div class="bs-progress-stacked">
               <div class="bs-progress-segment" style="width: 40%">
                 <div class="bs-progress-bar bs-progress-lg bs-bg-success">40% Listo</div>
@@ -190,13 +190,13 @@
     </section>
     <hr class="divider" />
     <section class="topic-section">
-      <h2 class="section-title bootstrap">Striped y Animacion</h2>
-      <p class="section-desc">Bootstrap incluye variantes con patron de rayas y animacion de movimiento, utiles para indicar que un proceso esta en curso.</p>
+      <h2 class="section-title bootstrap">Striped y Animación</h2>
+      <p class="section-desc">Bootstrap incluye variantes con patrón de rayas y animación de movimiento, útiles para indicar que un proceso está en curso.</p>
       <div class="cards-grid">
         <div class="card info">
           <div class="card-header"><h3>Clases de Variantes</h3></div>
           <ul class="def-list">
-            <li><span class="def-term">.progress-bar-striped:</span> Agrega un patron de rayas diagonales sobre la barra usando un gradiente CSS.</li>
+            <li><span class="def-term">.progress-bar-striped:</span> Agrega un patrón de rayas diagonales sobre la barra usando un gradiente CSS.</li>
             <li><span class="def-term">.progress-bar-animated:</span> Anima las rayas para dar efecto de movimiento. Requiere .progress-bar-striped.</li>
           </ul>
           <CodeBlock language="html" code='<!-- Barra con rayas -->
@@ -209,7 +209,7 @@
   <div class="progress-bar progress-bar-striped progress-bar-animated" style="width: 60%"></div>
 </div>
 
-<!-- Combinacion: color + striped + animated -->
+<!-- Combinación: color + striped + animated -->
 <div class="progress" role="progressbar" aria-valuenow="45" aria-valuemin="0" aria-valuemax="100">
   <div class="progress-bar bg-success progress-bar-striped progress-bar-animated"
        style="width: 45%">
@@ -242,7 +242,7 @@
     <hr class="divider" />
     <section class="topic-section">
       <h2 class="section-title bootstrap">Alto Personalizado</h2>
-      <p class="section-desc">El alto de la barra se controla directamente en el contenedor <code>.progress</code> via la propiedad CSS <code>height</code>. La barra interna se adapta automaticamente.</p>
+      <p class="section-desc">El alto de la barra se controla directamente en el contenedor <code>.progress</code> vía la propiedad CSS <code>height</code>. La barra interna se adapta automáticamente.</p>
       <div class="cards-grid">
         <div class="card info">
           <div class="card-header"><h3>Controlar la Altura</h3></div>
@@ -295,12 +295,12 @@
     </section>
     <hr class="divider" />
     <section class="topic-section">
-      <h2 class="section-title bootstrap">Uso Dinamico con JavaScript</h2>
-      <p class="section-desc">En proyectos reales la barra de progreso se actualiza dinamicamente desde JavaScript para reflejar el avance de una operacion (subida de archivo, carga de datos, etc.).</p>
+      <h2 class="section-title bootstrap">Uso Dinámico con JavaScript</h2>
+      <p class="section-desc">En proyectos reales la barra de progreso se actualiza dinámicamente desde JavaScript para reflejar el avance de una operación (subida de archivo, carga de datos, etc.).</p>
       <div class="cards-grid">
         <div class="card info">
           <div class="card-header"><h3>Actualizar con JS</h3></div>
-          <CodeBlock language="javascript" code="// Funcion para actualizar una barra de progreso
+          <CodeBlock language="javascript" code="// Función para actualizar una barra de progreso
 function setProgress(barElement, percent) {
   const clamped = Math.min(100, Math.max(0, percent));
   barElement.style.width = clamped + '%';
@@ -316,7 +316,7 @@ function setProgress(barElement, percent) {
 const bar = document.querySelector('.progress-bar');
 setProgress(bar, 75);
 
-// Simulacion de descarga con setInterval
+// Simulación de descarga con setInterval
 let progress = 0;
 const interval = setInterval(() => {
   progress += Math.random() * 15;
@@ -345,7 +345,7 @@ async function descargarConProgreso(url, progressBar) {
 }" />
         </div>
         <div class="card recommended">
-          <div class="card-header"><h3>Demo: Simulacion Interactiva</h3></div>
+          <div class="card-header"><h3>Demo: Simulación Interactiva</h3></div>
           <div class="bs-demo-area">
             <div class="bs-progress bs-progress-lg" role="progressbar" :aria-valuenow="simProgress" aria-valuemin="0" aria-valuemax="100">
               <div class="bs-progress-bar bs-bg-primary bs-striped" :class="{ 'bs-animated': simRunning }" :style="{ width: simProgress + '%' }">{{ simProgress > 0 ? simProgress + '%' : '' }}</div>
@@ -356,7 +356,7 @@ async function descargarConProgreso(url, progressBar) {
               <button class="sim-btn sim-btn-reset" @click="resetSim">&#9632; Reset</button>
               <span class="sim-status" :class="simStatusClass">{{ simStatusText }}</span>
             </div>
-            <p class="bs-demo-label mt">Multiples Tareas</p>
+            <p class="bs-demo-label mt">Múltiples Tareas</p>
             <div v-for="task in tasks" :key="task.id" class="task-row">
               <span class="task-name">{{ task.name }}</span>
               <div class="bs-progress task-bar" role="progressbar" :aria-valuenow="task.progress" aria-valuemin="0" aria-valuemax="100">
@@ -435,7 +435,7 @@ const tasks = ref<Task[]>([
   { id: 1, name: 'Compilar assets', progress: 0, colorClass: 'bs-bg-primary' },
   { id: 2, name: 'Ejecutar tests', progress: 0, colorClass: 'bs-bg-success' },
   { id: 3, name: 'Subir a servidor', progress: 0, colorClass: 'bs-bg-warning' },
-  { id: 4, name: 'Limpiar cache', progress: 0, colorClass: 'bs-bg-info' },
+  { id: 4, name: 'Limpiar caché', progress: 0, colorClass: 'bs-bg-info' },
 ])
 
 let taskIntervals: ReturnType<typeof setInterval>[] = []

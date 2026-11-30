@@ -2,31 +2,31 @@
   <div class="module-content">
     <div class="header-section">
       <h1 class="main-title bootstrap">Navbar</h1>
-      <p class="subtitle">Barra de navegacion responsiva con soporte para branding, links, formularios, dropdowns y colapso en dispositivos moviles.</p>
+      <p class="subtitle">Barra de navegación responsiva con soporte para branding, links, formularios, dropdowns y colapso en dispositivos móviles.</p>
     </div>
     <section class="topic-section">
-      <h2 class="section-title bootstrap">Estructura Basica</h2>
-      <p class="section-desc">La navbar de Bootstrap se construye con el elemento <code>nav</code> y una serie de clases. Requiere <code>.navbar-expand{-sm|-md|-lg|-xl|-xxl}</code> para indicar el breakpoint en el que el menu debe expandirse.</p>
+      <h2 class="section-title bootstrap">Estructura Básica</h2>
+      <p class="section-desc">La navbar de Bootstrap se construye con el elemento <code>nav</code> y una serie de clases. Requiere <code>.navbar-expand{-sm|-md|-lg|-xl|-xxl}</code> para indicar el breakpoint en el que el menú debe expandirse.</p>
       <div class="cards-grid">
         <div class="card info">
           <div class="card-header"><h3>Componentes de una Navbar</h3></div>
           <ul class="def-list">
             <li><span class="def-term">.navbar:</span> Contenedor principal. Siempre requerido.</li>
-            <li><span class="def-term">.navbar-expand-{bp}:</span> Define el breakpoint de expansion. <code>lg</code> significa que el menu es horizontal en pantallas large y colapsa debajo de eso.</li>
+            <li><span class="def-term">.navbar-expand-{bp}:</span> Define el breakpoint de expansión. <code>lg</code> significa que el menú es horizontal en pantallas large y colapsa debajo de eso.</li>
             <li><span class="def-term">.navbar-brand:</span> Logotipo o nombre del sitio. Puede ser texto o imagen.</li>
-            <li><span class="def-term">.navbar-toggler:</span> El boton hamburguesa visible en movil.</li>
-            <li><span class="def-term">.collapse.navbar-collapse:</span> Contenedor del menu que se oculta/muestra. Se enlaza con el toggler via <code>data-bs-target</code>.</li>
-            <li><span class="def-term">.navbar-nav:</span> Lista de enlaces de navegacion.</li>
-            <li><span class="def-term">.nav-item / .nav-link:</span> Elemento e hipervinculo de cada item del menu.</li>
+            <li><span class="def-term">.navbar-toggler:</span> El botón hamburguesa visible en móvil.</li>
+            <li><span class="def-term">.collapse.navbar-collapse:</span> Contenedor del menú que se oculta/muestra. Se enlaza con el toggler vía <code>data-bs-target</code>.</li>
+            <li><span class="def-term">.navbar-nav:</span> Lista de enlaces de navegación.</li>
+            <li><span class="def-term">.nav-item / .nav-link:</span> Elemento e hipervínculo de cada item del menú.</li>
           </ul>
         </div>
         <div class="card recommended">
-          <div class="card-header"><h3>Navbar Minima Funcional</h3></div>
+          <div class="card-header"><h3>Navbar Mínima Funcional</h3></div>
           <CodeBlock language="html" code='<nav class="navbar navbar-expand-lg bg-dark" data-bs-theme="dark">
   <div class="container-fluid">
     <!-- Logotipo / Nombre del sitio -->
     <a class="navbar-brand" href="#">MiSitio</a>
-    <!-- Boton hamburguesa (solo visible en movil) -->
+    <!-- Botón hamburguesa (solo visible en móvil) -->
     <button class="navbar-toggler" type="button"
             data-bs-toggle="collapse"
             data-bs-target="#navMenu"
@@ -62,12 +62,12 @@
         <div class="card info">
           <div class="card-header"><h3>Con data-bs-theme (BS 5.3+)</h3></div>
           <p>Nuevo en Bootstrap 5.3: usar el atributo HTML en lugar de clases para definir el tema de color de componentes.</p>
-          <CodeBlock language="html" code='<!-- Tema oscuro (nuevo metodo BS 5.3) -->
+          <CodeBlock language="html" code='<!-- Tema oscuro (nuevo método BS 5.3) -->
 <nav class="navbar navbar-expand-lg bg-body-tertiary" data-bs-theme="dark">
   ...
 </nav>
 
-<!-- Tema claro (nuevo metodo BS 5.3) -->
+<!-- Tema claro (nuevo método BS 5.3) -->
 <nav class="navbar navbar-expand-lg bg-body-tertiary" data-bs-theme="light">
   ...
 </nav>
@@ -79,7 +79,7 @@
 <nav class="navbar navbar-expand-lg bg-success" data-bs-theme="dark">...</nav>
 <nav class="navbar navbar-expand-lg bg-danger" data-bs-theme="dark">...</nav>
 
-<!-- Metodo antiguo (DEPRECADO en 5.3, evitar en proyectos nuevos) -->
+<!-- Método antiguo (DEPRECADO en 5.3, evitar en proyectos nuevos) -->
 <nav class="navbar navbar-expand-lg navbar-dark bg-dark">...</nav>
 <nav class="navbar navbar-expand-lg navbar-light bg-light">...</nav>' />
         </div>
@@ -106,7 +106,7 @@
     <hr class="divider" />
     <section class="topic-section">
       <h2 class="section-title bootstrap">Contenido en la Navbar</h2>
-      <p class="section-desc">La navbar puede incluir mucho mas que simples links: formularios de busqueda, dropdowns, texto, botones e incluso imagenes como logotipo.</p>
+      <p class="section-desc">La navbar puede incluir mucho más que simples links: formularios de búsqueda, dropdowns, texto, botones e incluso imágenes como logotipo.</p>
       <div class="cards-grid">
         <div class="card info">
           <div class="card-header"><h3>Dropdown en la Navbar</h3></div>
@@ -123,7 +123,7 @@
       Productos
     </a>
     <ul class="dropdown-menu dropdown-menu-end">
-      <li><a class="dropdown-item" href="#">Electronica</a></li>
+      <li><a class="dropdown-item" href="#">Electrónica</a></li>
       <li><a class="dropdown-item" href="#">Ropa</a></li>
       <li><hr class="dropdown-divider"></li>
       <li><a class="dropdown-item" href="#">Ver todo</a></li>
@@ -136,8 +136,8 @@
           <div class="preview-content">
             <div class="btn-toggle-group">
               <button :class="['demo-btn', { active: contentDemo === 'dropdown' }]" @click="contentDemo = 'dropdown'">Dropdown</button>
-              <button :class="['demo-btn', { active: contentDemo === 'search' }]" @click="contentDemo = 'search'">Busqueda</button>
-              <button :class="['demo-btn', { active: contentDemo === 'text' }]" @click="contentDemo = 'text'">Texto + Boton</button>
+              <button :class="['demo-btn', { active: contentDemo === 'search' }]" @click="contentDemo = 'search'">Búsqueda</button>
+              <button :class="['demo-btn', { active: contentDemo === 'text' }]" @click="contentDemo = 'text'">Texto + Botón</button>
             </div>
             <div v-if="contentDemo === 'dropdown'" class="navbar-preview nb-dark">
               <div class="nb-brand">MiApp</div>
@@ -146,7 +146,7 @@
                 <div class="nb-dropdown-wrap">
                   <button class="nb-link nb-dropdown-btn" @click="dropdownOpen = !dropdownOpen">Productos ▾</button>
                   <div v-if="dropdownOpen" class="nb-dropdown-menu">
-                    <a class="nb-dd-item">Electronica</a>
+                    <a class="nb-dd-item">Electrónica</a>
                     <a class="nb-dd-item">Ropa</a>
                     <hr class="nb-dd-divider">
                     <a class="nb-dd-item">Ver todo</a>
@@ -170,7 +170,7 @@
                 <a class="nb-link nb-active">Inicio</a>
               </div>
               <span class="nb-text">Bienvenido, Alex</span>
-              <button class="nb-btn-outline">Cerrar sesion</button>
+              <button class="nb-btn-outline">Cerrar sesión</button>
             </div>
           </div>
         </div>
@@ -203,16 +203,16 @@
     Bienvenido, Alex
   </span>
 
-  <!-- Boton (NO nav-link) -->
+  <!-- Botón (NO nav-link) -->
   <button class="btn btn-outline-light" type="button">
-    Cerrar sesion
+    Cerrar sesión
   </button>
 </div>' />
           <div class="mini-navbar-preview">
             <div class="nb-brand nb-brand-sm">MiApp</div>
             <a class="nb-link nb-active nb-link-sm" href="#">Inicio</a>
             <span class="nb-text-sm">Bienvenido, Alex</span>
-            <button class="nb-btn-outline nb-btn-sm">Cerrar sesion</button>
+            <button class="nb-btn-outline nb-btn-sm">Cerrar sesión</button>
           </div>
         </div>
       </div>
@@ -223,10 +223,10 @@
       <p class="section-desc">Bootstrap ofrece clases utilitarias para fijar la navbar en la parte superior o inferior de la pantalla, o para que se quede fija al hacer scroll.</p>
       <div class="cards-grid">
         <div class="card info">
-          <div class="card-header"><h3>Clases de Posicion</h3></div>
+          <div class="card-header"><h3>Clases de Posición</h3></div>
           <ul class="def-list">
-            <li><span class="def-term">.sticky-top:</span> La navbar se fija en la parte superior al hacer scroll, pero empieza en su posicion natural en el documento. El contenido fluye normalmente. <strong>Recomendado</strong>.</li>
-            <li><span class="def-term">.fixed-top:</span> La navbar esta siempre fija en la parte superior de la ventana (<code>position: fixed</code>). Requiere agregar <code>padding-top</code> al body para que no tape el contenido.</li>
+            <li><span class="def-term">.sticky-top:</span> La navbar se fija en la parte superior al hacer scroll, pero empieza en su posición natural en el documento. El contenido fluye normalmente. <strong>Recomendado</strong>.</li>
+            <li><span class="def-term">.fixed-top:</span> La navbar está siempre fija en la parte superior de la ventana (<code>position: fixed</code>). Requiere agregar <code>padding-top</code> al body para que no tape el contenido.</li>
             <li><span class="def-term">.fixed-bottom:</span> Igual que <code>fixed-top</code> pero en la parte inferior.</li>
           </ul>
           <CodeBlock language="html" code='<!-- Fija al hacer scroll (recomendado) -->
@@ -246,13 +246,13 @@
 </nav>' />
         </div>
         <div class="card info">
-          <div class="card-header"><h3>Breakpoints de Expansion</h3></div>
-          <p>El sufijo en <code>.navbar-expand-{bp}</code> controla en que anchura el menu se muestra horizontal. Debajo de ese breakpoint, se muestra el boton hamburguesa.</p>
+          <div class="card-header"><h3>Breakpoints de Expansión</h3></div>
+          <p>El sufijo en <code>.navbar-expand-{bp}</code> controla en qué anchura el menú se muestra horizontal. Debajo de ese breakpoint, se muestra el botón hamburguesa.</p>
           <ul class="def-list">
             <li><span class="def-term">.navbar-expand (sin sufijo):</span> Siempre horizontal, nunca colapsa.</li>
             <li><span class="def-term">.navbar-expand-sm:</span> Horizontal desde 576px.</li>
             <li><span class="def-term">.navbar-expand-md:</span> Horizontal desde 768px.</li>
-            <li><span class="def-term">.navbar-expand-lg:</span> Horizontal desde 992px. <strong>El mas comun.</strong></li>
+            <li><span class="def-term">.navbar-expand-lg:</span> Horizontal desde 992px. <strong>El más común.</strong></li>
             <li><span class="def-term">.navbar-expand-xl:</span> Horizontal desde 1200px.</li>
             <li><span class="def-term">.navbar-expand-xxl:</span> Horizontal desde 1400px.</li>
           </ul>
@@ -271,13 +271,13 @@
     <hr class="divider" />
     <section class="topic-section">
       <h2 class="section-title bootstrap">Contenedores en la Navbar</h2>
-      <p class="section-desc">El contenedor interno de la navbar controla el ancho maximo del contenido y su centrado horizontal. Es un detalle clave para el layout de la navbar.</p>
+      <p class="section-desc">El contenedor interno de la navbar controla el ancho máximo del contenido y su centrado horizontal. Es un detalle clave para el layout de la navbar.</p>
       <div class="cards-grid">
         <div class="card info">
           <div class="card-header"><h3>.container vs .container-fluid</h3></div>
           <ul class="def-list">
             <li><span class="def-term">.container-fluid:</span> El contenido de la navbar ocupa el 100% del ancho.</li>
-            <li><span class="def-term">.container:</span> El contenido de la navbar se limita al ancho maximo del breakpoint actual y se centra. Recomendado para sitios con layout centrado.</li>
+            <li><span class="def-term">.container:</span> El contenido de la navbar se limita al ancho máximo del breakpoint actual y se centra. Recomendado para sitios con layout centrado.</li>
             <li><span class="def-term">.container-{bp}:</span> Fluido hasta el breakpoint indicado, luego se comporta como <code>.container</code>.</li>
           </ul>
           <CodeBlock language="html" code='<!-- Navbar full width (todo el viewport) -->
@@ -287,7 +287,7 @@
   </div>
 </nav>
 
-<!-- Navbar con contenido centrado y ancho maximo -->
+<!-- Navbar con contenido centrado y ancho máximo -->
 <nav class="navbar navbar-expand-lg bg-dark">
   <div class="container">
     <a class="navbar-brand" href="#">Centrada</a>
@@ -295,7 +295,7 @@
 </nav>' />
         </div>
         <div class="preview-container">
-          <div class="preview-header">Demo: Contenedores y Alineacion</div>
+          <div class="preview-header">Demo: Contenedores y Alineación</div>
           <div class="preview-content">
             <div class="btn-toggle-group">
               <button :class="['demo-btn', { active: containerDemo === 'fluid' }]" @click="containerDemo = 'fluid'">container-fluid</button>
@@ -357,30 +357,30 @@
     </section>
     <hr class="divider" />
     <section class="topic-section">
-      <h2 class="section-title bootstrap">Control via JavaScript</h2>
-      <p class="section-desc">Ademas de los atributos <code>data-bs-*</code>, puedes controlar el comportamiento de la navbar programaticamente con la API de Bootstrap o con JavaScript puro para detectar scroll.</p>
+      <h2 class="section-title bootstrap">Control vía JavaScript</h2>
+      <p class="section-desc">Además de los atributos <code>data-bs-*</code>, puedes controlar el comportamiento de la navbar programáticamente con la API de Bootstrap o con JavaScript puro para detectar scroll.</p>
       <div class="cards-grid">
         <div class="card info">
           <div class="card-header"><h3>API de Collapse</h3></div>
-          <p>La navbar usa el componente Collapse de Bootstrap internamente. Puedes manipularlo via JS:</p>
-          <CodeBlock language="javascript" code='// Obtener la instancia del collapse
+          <p>La navbar usa el componente Collapse de Bootstrap internamente. Puedes manipularlo vía JS. <strong>Importante:</strong> por defecto, crear una instancia de Collapse (<code>new Collapse()</code> o <code>getOrCreateInstance()</code>) alterna el elemento de inmediato (opción <code>toggle: true</code>). Para obtener la instancia sin abrir ni cerrar el menú, pasa <code>{ toggle: false }</code>.</p>
+          <CodeBlock language="javascript" code='// Obtener la instancia del collapse SIN alternarlo
 const navCollapse = document.getElementById("navMenu");
 const bsCollapse = bootstrap.Collapse.getOrCreateInstance(navCollapse, {
   toggle: false,
 });
 
-// Metodos
-bsCollapse.show();    // Abrir el menu
-bsCollapse.hide();    // Cerrar el menu
+// Métodos
+bsCollapse.show();    // Abrir el menú
+bsCollapse.hide();    // Cerrar el menú
 bsCollapse.toggle();  // Alternar
 
-// Cerrar el menu al hacer click en un link (util en SPAs).
+// Cerrar el menú al hacer click en un link (útil en SPAs).
 // Se usan solo los enlaces reales, no los toggles de dropdown.
 document
   .querySelectorAll(".navbar-nav .nav-link:not(.dropdown-toggle)")
   .forEach((link) => {
     link.addEventListener("click", () => {
-      // Solo si el menu esta desplegado (vista movil)
+      // Solo si el menú está desplegado (vista móvil)
       if (navCollapse.classList.contains("show")) {
         bsCollapse.hide();
       }
@@ -389,10 +389,10 @@ document
 
 // Eventos del collapse
 navCollapse.addEventListener("show.bs.collapse", () => {
-  console.log("El menu se esta abriendo");
+  console.log("El menú se está abriendo");
 });
 navCollapse.addEventListener("hidden.bs.collapse", () => {
-  console.log("El menu esta completamente cerrado");
+  console.log("El menú está completamente cerrado");
 });' />
         </div>
       </div>
