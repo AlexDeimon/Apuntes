@@ -35,6 +35,7 @@ export const modules: Record<string, Module[]> = {
     { id: 'filtros', name: 'Filtros', icon: '/Apuntes/v2/icons/filtros.png' },
     { id: 'clippath', name: 'Clip-path', icon: '/Apuntes/v2/icons/clip-path.png' },
     { id: 'transform', name: 'Transform', icon: '/Apuntes/v2/icons/Transform.png' },
+    { id: 'transition', name: 'Transition', icon: '/Apuntes/v2/icons/transition.png' },
   ],
   js: [
     { id: 'fundamentos', name: 'Fundamentos JS', icon: '/Apuntes/v2/icons/javascript.svg' },

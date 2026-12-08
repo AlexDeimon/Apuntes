@@ -145,6 +145,11 @@ const router = createRouter({
       component: () => import('@/views/CSS/TransformCSS.vue'),
     },
     {
+      path: '/css/transition',
+      name: 'css-transition',
+      component: () => import('@/views/CSS/TransitionCSS.vue'),
+    },
+    {
       path: '/js/fundamentos',
       name: 'js-fundamentos',
       component: () => import('@/views/JavaScript/FundamentosJS.vue'),
