@@ -230,6 +230,11 @@ const router = createRouter({
       component: () => import('@/views/JavaScript/AjaxJS.vue'),
     },
     {
+      path: '/js/axios',
+      name: 'js-axios',
+      component: () => import('@/views/JavaScript/AxiosJS.vue'),
+    },
+    {
       path: '/bootstrap/inicio',
       name: 'bootstrap-inicio',
       component: () => import('@/views/Bootstrap/InicioBootstrap.vue'),

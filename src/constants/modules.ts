@@ -54,6 +54,7 @@ export const modules: Record<string, Module[]> = {
     { id: 'promesas', name: 'Promesas', icon: '/Apuntes/v2/icons/funcionesJS.png' },
     { id: 'asyncawait', name: 'Async / Await', icon: '/Apuntes/v2/icons/async-await.png' },
     { id: 'ajax', name: 'AJAX', icon: '/Apuntes/v2/icons/ajax.png' },
+    { id: 'axios', name: 'Axios', icon: '/Apuntes/v2/icons/Axios.webp' },
   ],
   bootstrap: [
     { id: 'inicio', name: 'Iniciando con Bootstrap', icon: '/Apuntes/v2/icons/bootstrap.svg' },
