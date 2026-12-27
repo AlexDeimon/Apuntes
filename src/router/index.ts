@@ -240,6 +240,11 @@ const router = createRouter({
       component: () => import('@/views/Bootstrap/InicioBootstrap.vue'),
     },
     {
+      path: '/bootstrap/grid',
+      name: 'bootstrap-grid',
+      component: () => import('@/views/Bootstrap/GridBootstrap.vue'),
+    },
+    {
       path: '/bootstrap/imagenes',
       name: 'bootstrap-imagenes',
       component: () => import('@/views/Bootstrap/ImagenesBootstrap.vue'),

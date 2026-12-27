@@ -414,7 +414,8 @@
     </section>
     <hr class="divider">
     <ReferenceSection :references="[
-      { techId: 'bootstrap', moduleId: 'botones', text: 'Botones' }
+      { techId: 'bootstrap', moduleId: 'botones', text: 'Botones' },
+      { techId: 'bootstrap', moduleId: 'grid', text: 'Grid (row-cols y gutters)' }
     ]" />
   </div>
 </template>
